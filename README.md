@@ -1,4 +1,8 @@
+![Which emoji fits? Right answers for each emoji](docs/banner.png)
+
 # Emoji prediction
+
+![Python](https://img.shields.io/badge/Python-b31650?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-b31650?style=flat-square&logo=tensorflow&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-b31650?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-b31650?style=flat-square&logo=jupyter&logoColor=white)
 
 A university project from 2024: a small neural network that picks an emoji for a short sentence.
 
@@ -15,6 +19,12 @@ Each word becomes a vector from GloVe (50 numbers per word), and a two-layer LST
 ## Result
 
 62.5% correct on 56 test sentences, after training on only 132.
+
+It does best on 😩 and 😐. It never picked ♥️, and all 7 of those sentences were read as 😩.
+
+| | 😩 | 😀 | 😐 | 🍴 | ♥️ |
+|---|---|---|---|---|---|
+| Right | 14 of 16 | 12 of 18 | 7 of 8 | 2 of 7 | 0 of 7 |
 
 **Limit of this result:** the test sentences were also used to decide when to stop training, so the score on completely new sentences may be lower.
 
