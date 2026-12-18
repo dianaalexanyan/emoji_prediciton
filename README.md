@@ -1,8 +1,8 @@
-![Which emoji fits? Right answers for each emoji](docs/banner.png)
+![Emoji prediction: right answers for each emoji on 56 test sentences](docs/banner.png)
 
 # Emoji prediction
 
-![Python](docs/badges/python-b31650.svg) ![TensorFlow](docs/badges/tensorflow-b31650.svg) ![pandas](docs/badges/pandas-b31650.svg) ![Jupyter](docs/badges/jupyter-b31650.svg)
+![Python](docs/badges/python-59636e.svg) ![TensorFlow](docs/badges/tensorflow-59636e.svg) ![pandas](docs/badges/pandas-59636e.svg) ![Jupyter](docs/badges/jupyter-59636e.svg)
 
 A university project from 2024: a small neural network that picks an emoji for a short sentence.
 
