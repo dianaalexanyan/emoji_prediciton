@@ -2,7 +2,7 @@
 
 # Emoji prediction
 
-![Python](https://img.shields.io/badge/Python-b31650?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-b31650?style=flat-square&logo=tensorflow&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-b31650?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-b31650?style=flat-square&logo=jupyter&logoColor=white)
+![Python](docs/badges/python-b31650.svg) ![TensorFlow](docs/badges/tensorflow-b31650.svg) ![pandas](docs/badges/pandas-b31650.svg) ![Jupyter](docs/badges/jupyter-b31650.svg)
 
 A university project from 2024: a small neural network that picks an emoji for a short sentence.
 
